@@ -76,6 +76,15 @@ python -m py_compile app.py database.py models.py services.py main.py
 - 示例数据仅用于演示；生产需接入真实支付、配送与权限系统。
 - 数据库文件 `food_delivery.db` 为运行产物，已加入 `.gitignore`。
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/food-delivery-system" width="100%"></a>
+
+<sub>11 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## License
 
 MIT License，详见 [LICENSE](LICENSE)。
@@ -111,11 +120,3 @@ User (顾客/管理员)
 - 增加商家端与骑手端
 - 使用 FastAPI + React 重构为 Web 版
 
-<!-- project-chart:start -->
-
-## Project Composition
-
-<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/food-delivery-system" width="100%"></a>
-
-<sub>11 files by type · snapshot 2026-12-02</sub>
-<!-- project-chart:end -->
