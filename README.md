@@ -110,3 +110,12 @@ User (顾客/管理员)
 - 接入真实支付/配送 API
 - 增加商家端与骑手端
 - 使用 FastAPI + React 重构为 Web 版
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/food-delivery-system" width="100%"></a>
+
+<sub>11 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
